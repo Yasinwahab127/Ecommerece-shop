@@ -1,0 +1,64 @@
+<!-- wishlist.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Wishlist - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <a href="index.html">ShopHub</a>
+        </div>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html" class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="badge" id="cartBadge">0</span>
+          </a>
+          <a href="wishlist.html" class="active wishlist-icon">
+            <i class="fas fa-heart"></i>
+            <span class="badge" id="wishlistBadge">0</span>
+          </a>
+          <div class="user-menu">
+            <span id="userNameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn" style="display: none">
+              Logout
+            </button>
+          </div>
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wishlist-container">
+      <h1 class="page-title">My Wishlist</h1>
+
+      <div class="wishlist-grid" id="wishlistGrid">
+        <!-- Wishlist items will be dynamically inserted here -->
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/theme.js"></script>
+    <script>
+      // Protect wishlist page - redirect if not logged in
+      if (!localStorage.getItem("currentUser")) {
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,157 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHub - Modern E-Commerce</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <a href="index.html">ShopHub-Modern E-commerce</a>
+        </div>
+
+        <div class="nav-search">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+            class="search-input"
+          />
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="cart.html" class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="badge" id="cartBadge">0</span>
+          </a>
+          <a href="wishlist.html" class="wishlist-icon">
+            <i class="fas fa-heart"></i>
+            <span class="badge" id="wishlistBadge">0</span>
+          </a>
+          <div class="user-menu">
+            <span id="userNameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn" style="display: none">
+              Logout
+            </button>
+            <a href="login.html" id="loginLink">Login</a>
+          </div>
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+      <div class="slider-container">
+        <div class="slider-wrapper" id="sliderWrapper">
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+              alt="Sale"
+            />
+            <div class="slide-content">
+              <h2>Summer Sale</h2>
+              <p>Up to 50% off on selected items</p>
+              <a href="#" class="shop-now">Shop Now</a>
+            </div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+              alt="Fashion"
+            />
+            <div class="slide-content">
+              <h2>New Collection</h2>
+              <p>Discover the latest trends</p>
+              <a href="#" class="shop-now">Shop Now</a>
+            </div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b"
+              alt="Electronics"
+            />
+            <div class="slide-content">
+              <h2>Tech Deals</h2>
+              <p>Best electronics at great prices</p>
+              <a href="#" class="shop-now">Shop Now</a>
+            </div>
+          </div>
+        </div>
+
+        <button class="slider-btn prev" id="prevSlide">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next" id="nextSlide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <div class="slider-dots" id="sliderDots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+      <div class="filter-container">
+        <div class="filter-group">
+          <label for="categoryFilter">Category:</label>
+          <select id="categoryFilter" class="filter-select">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sortBy">Sort by:</label>
+          <select id="sortBy" class="filter-select">
+            <option value="default">Default</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Rating</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+      <div class="container">
+        <h2 class="section-title">Our Products</h2>
+        <div class="products-grid" id="productsGrid">
+          <!-- Products will be dynamically inserted here -->
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination">
+          <!-- Pagination will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+
+    <script src="js/products-list.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/hero-slider.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
